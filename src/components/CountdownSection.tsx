@@ -95,20 +95,8 @@ export const CountdownSection: React.FC = () => {
             src={ASSETS.elephantBackdrop}
             alt="Royal elephant standing amidst blooming pink lotuses"
             className="w-full h-auto block select-none pointer-events-none"
-            style={{
-              WebkitMaskImage:
-                'linear-gradient(to bottom, transparent 0%, black 18%, black 100%)',
-              maskImage:
-                'linear-gradient(to bottom, transparent 0%, black 18%, black 100%)',
-            }}
           />
         </motion.div>
-
-        {/* Smooth cream top blend */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 top-0 h-[26cqw] bg-gradient-to-b from-[#FFF0E1] via-[#FFF0E1]/80 to-transparent pointer-events-none"
-        />
 
         {/* Countdown Overlay Content */}
         <div

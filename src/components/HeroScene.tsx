@@ -160,7 +160,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
   });
 
   // As user scrolls below the header, the couple names gently glide down behind the Ram Mandir temple and fade out
-  const namesScrollY = useTransform(smoothScroll, [0, 0.28], ['0cqw', '36cqw']);
+  const namesScrollY = useTransform(smoothScroll, [0, 0.28], ['0cqw', '44cqw']);
   const namesScrollOpacity = useTransform(smoothScroll, [0, 0.1, 0.24], [1, 0.78, 0]);
   const namesScrollScale = useTransform(smoothScroll, [0, 0.28], [1, 0.88]);
 
@@ -168,7 +168,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
   const sunParallaxY = useTransform(smoothScroll, [0, 0.5], ['0cqw', '15cqw']);
   const cloudsParallaxY = useTransform(smoothScroll, [0, 0.5], ['0cqw', '9cqw']);
   const mountainParallaxY = useTransform(smoothScroll, [0, 0.5], ['0cqw', '7cqw']);
-  const templeParallaxY = useTransform(smoothScroll, [0, 0.6], ['0cqw', '-4cqw']);
+  const templeParallaxY = useTransform(smoothScroll, [0, 0.6], ['0cqw', '-2cqw']);
 
   const triggerBell = (bell: BellConfig) => {
     audioManager.playTempleBell(bell.pitch);
@@ -183,7 +183,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
       ref={sectionRef}
       aria-label="Wedding Invitation Cover and Sacred Invocation"
       className="relative w-full overflow-hidden bg-[#FFF0E1]"
-      style={{ height: '368cqw' }}
+      style={{ height: '374cqw' }}
     >
       {/* Layer 1: Sky & Sun & Clouds & Mountains Backdrop */}
       <div className="absolute inset-x-0 top-0 w-full" style={{ height: '240cqw' }}>
@@ -332,24 +332,11 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
             src={ASSETS.temple}
             alt="Grand Ram Mandir Temple with bride and groom walking up the ceremonial carpet"
             className="relative w-full h-auto block select-none"
-            style={{
-              zIndex: 8,
-              WebkitMaskImage:
-                'linear-gradient(to bottom, black 0%, black 88%, transparent 100%)',
-              maskImage:
-                'linear-gradient(to bottom, black 0%, black 88%, transparent 100%)',
-            }}
+            style={{ zIndex: 8 }}
           />
         </div>
         </motion.div>
       </motion.div>
-
-      {/* Smooth cream transition fade at bottom of Hero so Peacock Garden blends seamlessly */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 h-[28cqw] bg-gradient-to-b from-transparent via-[#FFF0E1]/75 to-[#FFF0E1] pointer-events-none"
-        style={{ zIndex: 11 }}
-      />
 
       {/* Layer 3: Top Floral Bell Arch Frame */}
       <motion.div
@@ -418,10 +405,10 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
         );
       })}
 
-      {/* Layer 5: Couple Display Heading ("Sudipta weds Punyashree") — sits behind the temple (zIndex 6 < 8) so it tucks smoothly into the temple on scroll */}
+      {/* Layer 5: Couple Display Heading ("Sudipta weds Punyashree") — positioned cleanly above the Bhagwa flag at rest, tucking behind temple on scroll */}
       <motion.div
         style={{
-          top: '21.8cqw',
+          top: '13.5cqw',
           zIndex: 6,
           y: namesScrollY,
           opacity: namesScrollOpacity,
@@ -436,20 +423,20 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
           className="flex flex-col items-center text-center px-[6cqw]"
         >
           <h1
-            className="font-display text-[#5F250F] tracking-[-0.01em] leading-[0.95] drop-shadow-[0_2px_10px_rgba(255,240,225,0.85)]"
-            style={{ fontSize: '12.2cqw' }}
+            className="font-display text-[#5F250F] tracking-[-0.01em] leading-[0.92] drop-shadow-[0_2px_10px_rgba(255,240,225,0.85)]"
+            style={{ fontSize: '10.6cqw' }}
           >
             {INVITATION_COPY.groom}
           </h1>
           <span
-            className="font-script text-[#AB5626] leading-[0.85] my-[0.5cqw]"
-            style={{ fontSize: '7.5cqw' }}
+            className="font-script text-[#AB5626] leading-[0.82] my-[3.2cqw]"
+            style={{ fontSize: '6.4cqw' }}
           >
             {INVITATION_COPY.joining}
           </span>
           <h2
-            className="font-display text-[#5F250F] tracking-[-0.01em] leading-[0.95] drop-shadow-[0_2px_10px_rgba(255,240,225,0.85)]"
-            style={{ fontSize: '12.2cqw' }}
+            className="font-display text-[#5F250F] tracking-[-0.01em] leading-[0.92] drop-shadow-[0_2px_10px_rgba(255,240,225,0.85)]"
+            style={{ fontSize: '10.6cqw' }}
           >
             {INVITATION_COPY.bride}
           </h2>

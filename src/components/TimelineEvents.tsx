@@ -11,71 +11,52 @@ export const TimelineEvents: React.FC = () => {
 
   const smoothScroll = useSpring(scrollYProgress, {
     stiffness: 110,
-    damping: 24,
+    damping: 26,
     mass: 0.35,
   });
 
-  // Coordinated spring-smoothed scroll parallax so Peacock Pavilions and Peacock Terrace stay seamlessly blended
-  const pavilionY = useTransform(smoothScroll, [0, 0.45], ['8cqw', '-6cqw']);
-  const terraceY = useTransform(smoothScroll, [0, 0.45], ['10cqw', '-4cqw']);
+  // Gentle unified scroll rise so Peacock Pavilions and Peacock Terrace glide together without tearing or white washout
+  const sceneY = useTransform(smoothScroll, [0, 0.35], ['6cqw', '0cqw']);
 
   return (
     <section
       ref={sectionRef}
       aria-label="Wedding Events Timeline"
-      className="relative w-full overflow-hidden"
-      style={{ marginTop: '-22cqw', zIndex: 12 }}
+      className="relative w-full overflow-visible"
+      style={{ marginTop: '-64cqw', zIndex: 14 }}
     >
-      {/* Top Peacock Pillar Pavilions — alpha-masked top & bottom so it dissolves softly into Hero arch & Peacock Terrace */}
       <motion.div
-        style={{ y: pavilionY, zIndex: 2, willChange: 'transform' }}
-        className="relative w-full pointer-events-none"
+        style={{ y: sceneY, willChange: 'transform' }}
+        className="relative w-full"
       >
-        <img
-          src={ASSETS.peacockGarden}
-          alt="Royal sandstone garden pavilions"
-          className="w-full h-auto block select-none"
-          style={{
-            WebkitMaskImage:
-              'linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.45) 14%, black 34%, black 74%, transparent 100%)',
-            maskImage:
-              'linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.45) 14%, black 34%, black 74%, transparent 100%)',
-          }}
-        />
-      </motion.div>
+        {/* Top Peacock Pillar Pavilions — uses native transparent WebP alpha cutout so Punyashree's parents remain crisp inside the center opening with zero gap and zero white cast */}
+        <div className="relative w-full pointer-events-none" style={{ zIndex: 2 }}>
+          <img
+            src={ASSETS.peacockGarden}
+            alt="Royal sandstone garden pavilions"
+            className="w-full h-auto block select-none"
+          />
+        </div>
 
-      {/* Twin Peacock Arch + Warm Sand Terrace Backdrop */}
-      <motion.div
-        style={{ y: terraceY, marginTop: '-84cqw', zIndex: 4, willChange: 'transform' }}
-        className="relative w-full overflow-hidden"
-      >
-        <div className="relative w-full overflow-hidden" style={{ height: '496cqw' }}>
+        {/* Twin Peacock Arch + Warm Sand Terrace Backdrop — native alpha cutout sits directly over the garden path */}
+        <div
+          className="relative w-full overflow-hidden"
+          style={{ marginTop: '-86cqw', zIndex: 4, height: '400cqw' }}
+        >
           <img
             src={ASSETS.timelineArch}
             alt="Peacock garden terrace backdrop"
             className="w-full h-auto block select-none pointer-events-none"
-            style={{
-              WebkitMaskImage:
-                'linear-gradient(to bottom, transparent 0%, black 11%, black 90%, transparent 100%)',
-              maskImage:
-                'linear-gradient(to bottom, transparent 0%, black 11%, black 90%, transparent 100%)',
-            }}
           />
 
-          {/* Soft bottom gradient merging seamlessly into the Grand Mandap below */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-x-0 bottom-0 h-[32cqw] bg-gradient-to-b from-transparent via-[#FFF0E1]/75 to-[#FFF0E1] pointer-events-none z-10"
-          />
-
-          {/* Section Heading Overlay cleanly BELOW the stone staircase (staircase ends at ~147.5cqw) */}
+          {/* Section Heading Overlay cleanly BELOW the stone staircase */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
             className="absolute inset-x-0 flex flex-col items-center text-center px-[8cqw]"
-            style={{ top: '154cqw', zIndex: 10 }}
+            style={{ top: '140cqw', zIndex: 10 }}
           >
             <h2
               className="font-display text-[#5F250F] leading-[1.08] tracking-tight"
@@ -155,7 +136,7 @@ export const TimelineEvents: React.FC = () => {
             style={{ top: '368cqw', width: '12cqw', zIndex: 7 }}
           />
 
-          {/* Staggered 6 Event Cards cleanly below the heading */}
+          {/* Staggered 4 Event Cards cleanly below the heading */}
           <div
             className="absolute inset-x-0 px-[4cqw] flex flex-col"
             style={{ top: '182cqw', gap: '0cqw', zIndex: 9 }}
@@ -233,7 +214,7 @@ export const TimelineEvents: React.FC = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
             className="absolute left-1/2 -translate-x-1/2 flex justify-center pointer-events-none"
-            style={{ bottom: '10cqw', width: '40cqw', zIndex: 11 }}
+            style={{ bottom: '12cqw', width: '40cqw', zIndex: 11 }}
           >
             <img
               src={ASSETS.lotusDivider}

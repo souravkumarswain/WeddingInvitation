@@ -50,8 +50,8 @@ export const CoupleStorySection: React.FC = () => {
     <section
       ref={sectionRef}
       aria-label="Meet the Bride and Groom and Photo Gallery"
-      className="relative w-full bg-[#FFF0E1] overflow-hidden"
-      style={{ marginTop: '-18cqw', zIndex: 14 }}
+      className="relative w-full overflow-hidden"
+      style={{ marginTop: '-14cqw', zIndex: 15 }}
     >
       {/* Grand Mandap & Scalloped Quote Card */}
       <motion.div
@@ -65,20 +65,16 @@ export const CoupleStorySection: React.FC = () => {
             className="w-full h-auto block select-none pointer-events-none"
             style={{
               WebkitMaskImage:
-                'linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%)',
+                'linear-gradient(to bottom, transparent 0%, black 10%, black 100%)',
               maskImage:
-                'linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%)',
+                'linear-gradient(to bottom, transparent 0%, black 10%, black 100%)',
             }}
           />
 
-          {/* Soft gradient masks for seamless merging above & below */}
+          {/* Warm cream backing strictly in lower portion below Mandap floor */}
           <div
             aria-hidden="true"
-            className="absolute inset-x-0 top-0 h-[18cqw] bg-gradient-to-b from-[#FFF0E1] via-[#FFF0E1]/65 to-transparent pointer-events-none"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-x-0 bottom-0 h-[26cqw] bg-gradient-to-b from-transparent via-[#FFF0E1]/85 to-[#FFF0E1] pointer-events-none"
+            className="absolute inset-x-0 bottom-0 h-[90cqw] bg-gradient-to-b from-transparent to-[#FFF0E1] pointer-events-none -z-10"
           />
 
           {/* Meet the BRIDE & GROOM Heading + Gold Story Frame (matches 523px / 121.6cqw reference ratio) */}

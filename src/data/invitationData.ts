@@ -86,13 +86,6 @@ export const INVITATION_COPY = {
 };
 
 export const WEDDING_EVENTS: WeddingEvent[] = [
-  // {
-  //   id: 'ring-ceremony',
-  //   title: 'Ring Ceremony',
-  //   date: '29th Aug 2026, Friday',
-  //   venue: 'Pune, Maharashtra',
-  //   time: '6 Pm Onwards',
-  // },
   {
     id: 'haldi-mehendi',
     title: 'Haldi & Mehendi',
@@ -100,13 +93,6 @@ export const WEDDING_EVENTS: WeddingEvent[] = [
     venue: 'Pune, Maharashtra',
     time: '6 Pm Onwards',
   },
-  // {
-  //   id: 'mayra',
-  //   title: 'Mayra',
-  //   date: '29th Aug 2026, Friday',
-  //   venue: 'Pune, Maharashtra',
-  //   time: '6 Pm Onwards',
-  // },
   {
     id: 'sangeet-night',
     title: 'Sangeet Night',

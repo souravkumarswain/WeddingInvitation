@@ -72,27 +72,27 @@ export const INVITATION_COPY = {
   ganeshaShlokaLine1: 'वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।',
   ganeshaShlokaLine2: 'निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥',
   heavenlyHeading: 'With The Heavenly Blessings From',
-  heavenlyNamesLine1: 'Late Shri. Rajmani Pathak & Smt. Ambika Pathak',
-  heavenlyNamesLine2: 'S/o. Shri. Rajmani Pathak & Smt. Ambika Pathak',
+  heavenlyNamesLine1: '',
+  heavenlyNamesLine2: 'Smt. Kanchanbala & Shri Sailendra Parida',
   inviteLead: 'With immense joy and happiness,',
   inviteBody:
-    'the Pathak Family invites you and your family to celebrate the wedding of their beloved son',
+    'the Parida Family invites you and your family to celebrate the wedding of their beloved son',
   groomParents:
-    'G/S/o. Shri. Rajmani Pathak & Smt. Ambika Pathak\nS/o. Shri. Rajmani Pathak & Smt. Ambika Pathak',
-  brideParentsLine1: 'G/S/o. Shri. Rajmani Pathak & Smt. Ambika Pathak',
-  brideParentsLine2: 'S/o. Shri. Rajmani Pathak & Smt. Ambika Pathak',
+    'Smt. Kanchanbala & Shri Sailendra Parida',
+  brideParentsLine1: '',
+  brideParentsLine2: 'Smt. Bilasini & Shri Pramod kumar Behera',
   storyQuote:
     "Our hearts are full and our smiles wide, we can hardly believe our dreamy eyed teen selves made it here! We’re ready to make memories that last a lifetime, and they’ll be incomplete without you by our side. Come celebrate our love, share our joy, eat . till you can’t move and help us make this day a beautiful, laughter-filled blur we’ll never forget!",
 };
 
 export const WEDDING_EVENTS: WeddingEvent[] = [
-  {
-    id: 'ring-ceremony',
-    title: 'Ring Ceremony',
-    date: '29th Aug 2026, Friday',
-    venue: 'Pune, Maharashtra',
-    time: '6 Pm Onwards',
-  },
+  // {
+  //   id: 'ring-ceremony',
+  //   title: 'Ring Ceremony',
+  //   date: '29th Aug 2026, Friday',
+  //   venue: 'Pune, Maharashtra',
+  //   time: '6 Pm Onwards',
+  // },
   {
     id: 'haldi-mehendi',
     title: 'Haldi & Mehendi',
@@ -100,13 +100,13 @@ export const WEDDING_EVENTS: WeddingEvent[] = [
     venue: 'Pune, Maharashtra',
     time: '6 Pm Onwards',
   },
-  {
-    id: 'mayra',
-    title: 'Mayra',
-    date: '29th Aug 2026, Friday',
-    venue: 'Pune, Maharashtra',
-    time: '6 Pm Onwards',
-  },
+  // {
+  //   id: 'mayra',
+  //   title: 'Mayra',
+  //   date: '29th Aug 2026, Friday',
+  //   venue: 'Pune, Maharashtra',
+  //   time: '6 Pm Onwards',
+  // },
   {
     id: 'sangeet-night',
     title: 'Sangeet Night',

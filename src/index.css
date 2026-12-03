@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+/* Reference custom webfont declarations with graceful serif/script fallbacks */
+@font-face {
+  font-family: "Gelgira Regular";
+  src: url("https://framerusercontent.com/assets/LV5KzB5re2SCkD3DfYWGNQACmk.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Omeliana Regular";
+  src: url("https://framerusercontent.com/assets/Sx8IEtFFqXKDCgz3BweIMSxnxQ.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Minion Pro Regular";
+  src: url("https://framerusercontent.com/assets/NvRoMAfVsaX6MJrgpu6H6gAEvWU.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Minion Pro Medium";
+  src: url("https://framerusercontent.com/assets/vCMB2rwiuP2nO39ukfVdvW3KtJo.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Minion Pro Semibold";
+  src: url("https://framerusercontent.com/assets/LJHqdl0pCaZin50wFj6UAvxtu8.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Minion Pro Bold";
+  src: url("https://framerusercontent.com/assets/YFfBiMbcrI14PLbUXzIfXwjOQg.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+}
+
+@layer base {
+  :root {
+    --font-display: "Gelgira Regular", "Cinzel", "Cormorant Garamond", Georgia, serif;
+    --font-script: "Omeliana Regular", "Carattere", cursive, serif;
+    --font-carattere: "Carattere", "Omeliana Regular", cursive, serif;
+    --font-minion-reg: "Minion Pro Regular", "EB Garamond", "Cormorant Garamond", Georgia, serif;
+    --font-minion-med: "Minion Pro Medium", "EB Garamond", "Cormorant Garamond", Georgia, serif;
+    --font-minion-semi: "Minion Pro Semibold", "EB Garamond", "Cormorant Garamond", Georgia, serif;
+    --font-minion-bold: "Minion Pro Bold", "EB Garamond", "Cormorant Garamond", Georgia, serif;
+    --font-devanagari: "Noto Serif Devanagari", "Tiro Devanagari Marathi", serif;
+    --font-devanagari-marathi: "Tiro Devanagari Marathi", "Noto Serif Devanagari", serif;
+    --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFF0E1;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF0E1;
+    color: #5F250F;
+    font-family: var(--font-minion-reg);
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-carattere {
+  font-family: var(--font-carattere);
+}
+
+.font-minion-reg {
+  font-family: var(--font-minion-reg);
+}
+
+.font-minion-med {
+  font-family: var(--font-minion-med);
+}
+
+.font-minion-semi {
+  font-family: var(--font-minion-semi);
+}
+
+.font-minion-bold {
+  font-family: var(--font-minion-bold);
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari);
+}
+
+.font-devanagari-marathi {
+  font-family: var(--font-devanagari-marathi);
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes cloud-drift-slow {
+  0%, 100% {
+    transform: translateX(-3%);
+  }
+  50% {
+    transform: translateX(3%);
+  }
+}
+
+@keyframes music-bar-pulse {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes sun-aura {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}

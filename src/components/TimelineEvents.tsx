@@ -41,7 +41,7 @@ export const TimelineEvents: React.FC = () => {
         {/* Twin Peacock Arch + Warm Sand Terrace Backdrop — native alpha cutout sits directly over the garden path */}
         <div
           className="relative w-full overflow-hidden"
-          style={{ marginTop: '-86cqw', zIndex: 4, height: '400cqw' }}
+          style={{ marginTop: '-86cqw', zIndex: 4, height: '410cqw' }}
         >
           <img
             src={ASSETS.timelineArch}

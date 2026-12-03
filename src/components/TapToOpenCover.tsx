@@ -124,7 +124,7 @@ export const TapToOpenCover: React.FC<TapToOpenCoverProps> = ({ onOpen }) => {
             </div>
 
             <p className="font-minion-reg text-[14px] text-[#6E3704] mb-6 max-w-[260px] leading-relaxed">
-              With the heavenly blessings of the Pathak Family, join us in celebrating our sacred union.
+              With the heavenly blessings of the Parida Family, join us in celebrating our sacred union.
             </p>
 
             {/* Primary Tap-to-Open Trigger */}

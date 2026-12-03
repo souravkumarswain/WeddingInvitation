@@ -239,7 +239,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
 
         {/* Flying Birds SVG Flock */}
         <motion.svg
-          viewBox="0 0 360 120"
+          viewBox="0 0 400 120"
           aria-hidden="true"
           initial={{ x: -30, opacity: 0 }}
           animate={isOpened ? { x: [0, 18, 0], opacity: 0.7 } : { x: -30, opacity: 0 }}
@@ -359,27 +359,29 @@ export const HeroScene: React.FC<HeroSceneProps> = ({ isOpened }) => {
         const ringCount = ringingBells[bell.id] || 0;
         return (
           <motion.button
-            key={bell.id}
+            key={`${bell.id}-${ringCount}`}
             type="button"
             aria-label="Ring sacred temple bell"
             onClick={() => triggerBell(bell)}
             onMouseEnter={() => triggerBell(bell)}
-            initial={{ rotate: bell.idleRotate * 2.5, opacity: 0 }}
+            initial={ringCount > 0 ? { rotate: 0, opacity: 1 } : { rotate: bell.idleRotate * 2.5, opacity: 0 }}
             animate={
               isOpened
-                ? {
-                    opacity: 1,
-                    rotate:
-                      ringCount > 0
-                        ? [0, -10, 8.5, -6, 4, -2, 0]
-                        : [bell.idleRotate, -bell.idleRotate, bell.idleRotate],
-                  }
+                ? ringCount > 0
+                  ? {
+                      opacity: 1,
+                      rotate: [0, -12, 10, -7.5, 5.5, -3.5, 2, -1, 0],
+                    }
+                  : {
+                      opacity: 1,
+                      rotate: [bell.idleRotate, -bell.idleRotate, bell.idleRotate],
+                    }
                 : { rotate: bell.idleRotate * 2.5, opacity: 0 }
             }
             transition={
               ringCount > 0
                 ? {
-                    rotate: { duration: 1.8, ease: 'easeOut' },
+                    rotate: { duration: 3.2, ease: 'easeOut' },
                     opacity: { duration: 0.7 },
                   }
                 : {

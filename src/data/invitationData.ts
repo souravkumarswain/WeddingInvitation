@@ -158,4 +158,4 @@ export const VENUE_LOCATIONS: VenueLocation[] = [
 export const WHATSAPP_NUMBER = '919819200906';
 
 // Target date ~191 days ahead so the 3-digit countdown displays live ticking seconds
-export const COUNTDOWN_TARGET_ISO = '2027-06-13T18:00:00+05:30';
+export const COUNTDOWN_TARGET_ISO = '2027-01-20T18:00:00+05:30';
